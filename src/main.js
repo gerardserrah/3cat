@@ -329,8 +329,10 @@ function updateDetectedInfoUI(detected) {
       ? 'Revista'
       : 'Tapa Normal';
   const spineText = isMag ? 'Sense llom' : `Llom ${engine.format.spineWidthMm.toFixed(1)}mm`;
-  $('book-format-badge').textContent =
-    `${detected.pageWidthMm}×${detected.pageHeightMm}mm · ${spineText} · ${typeLabel}`;
+  const badge = $('book-format-badge');
+  if (badge) {
+    badge.textContent = `${detected.pageWidthMm}×${detected.pageHeightMm}mm · ${spineText} · ${typeLabel}`;
+  }
 }
 
 function syncFormatFromPdfs(autoSelectCoverType = true) {
@@ -421,7 +423,8 @@ async function loadSampleBook() {
     syncFormatFromPdfs(true);
   } catch (err) {
     console.error(err);
-    $('book-format-badge').textContent = 'Puja els teus PDFs al panell dret';
+    const badge = $('book-format-badge');
+    if (badge) badge.textContent = 'Puja els teus PDFs al panell dret';
   } finally {
     hideStatus();
   }

@@ -3,10 +3,10 @@ import { EASINGS, getEasing } from './animator.js';
 let nextClipId = 1;
 
 export const CLIP_META = {
-  open:  { label: 'Obrir llibre',    color: '#22c55e', track: 0, defaultDur: 1.0 },
-  flip:  { label: 'Passar pàgines',  color: '#f59e0b', track: 1, defaultDur: 3.6 },
-  close: { label: 'Tancar llibre',   color: '#a855f7', track: 0, defaultDur: 1.0 },
-  turn:  { label: 'Volta 360º',      color: '#4f7cff', track: 2, defaultDur: 4.0 },
+  open:  { label: 'Obrir llibre',    color: '#E9456C', track: 0, defaultDur: 1.0 },
+  flip:  { label: 'Passar pàgines',  color: '#BE2649', track: 1, defaultDur: 3.6 },
+  close: { label: 'Tancar llibre',   color: '#AA1340', track: 0, defaultDur: 1.0 },
+  turn:  { label: 'Volta 360º',      color: '#950036', track: 2, defaultDur: 4.0 },
 };
 
 export const TIMELINE_PRESETS = {
